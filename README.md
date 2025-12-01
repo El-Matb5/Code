@@ -76,11 +76,11 @@ python youtube_transcript_downloader.py VIDEO_ID --stt-format --download-audio
 ## Examples
 
 ```bash
-# Arabic video with STT dataset
+# video with STT dataset
 python youtube_transcript_downloader.py ZTxe10wR9i8 --stt-format --download-audio -o arabic_dataset
 
-# English video, custom sample rate
-python youtube_transcript_downloader.py LSP2yGhZmzU --stt-format --download-audio --sample-rate 22050 -o english_dataset
+# custom sample rate
+python youtube_transcript_downloader.py LSP2yGhZmzU --stt-format --download-audio --sample-rate 22050 -o en_dataset
 
 # Quick preview without saving
 python youtube_transcript_downloader.py VIDEO_ID --no-export
@@ -92,3 +92,4 @@ python youtube_transcript_downloader.py VIDEO_ID --no-export
 - youtube-transcript-api
 - yt-dlp (for audio download)
 - FFmpeg (for audio segmentation)
+
